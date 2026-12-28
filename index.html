@@ -48,9 +48,12 @@
     "https://github.com/extremeowen",
     "https://t.me/extremeowen"
   ],
-  "knowsAbout": ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Node.js", "C#", ".NET", "Flutter", "PWA"],
+  "knowsAbout": ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Node.js", "Express", "C#", ".NET", "Flutter", "Dart", "Python", "FastAPI", "Docker", "OpenTelemetry", "PWA"],
   "knowsLanguage": ["uk", "en"],
-  "alumniOf": { "@type": "EducationalOrganization", "name": "College" },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "ЛНТУ (Луцький національний технічний університет), ІПЗ-32" },
+    { "@type": "EducationalOrganization", "name": "ВОФК НУХТ, ІПЗ (2021–2025)" }
+  ],
   "hasPart": [
     { "@type": "WebSite", "name": "owenvibe", "url": "https://extremeowen.is-a.dev/" }
   ]
@@ -188,8 +191,13 @@
           <span class="tag">TypeScript</span>
           <span class="tag">React</span>
           <span class="tag">Node.js</span>
+          <span class="tag">Express</span>
+          <span class="tag">Python / FastAPI</span>
           <span class="tag">C# / .NET</span>
-          <span class="tag">Flutter</span>
+          <span class="tag">Flutter / Dart</span>
+          <span class="tag">SQLite / PostgreSQL</span>
+          <span class="tag">Docker</span>
+          <span class="tag">OpenTelemetry</span>
           <span class="tag">Git</span>
           <span class="tag">AI-assisted</span>
         </div>
@@ -208,22 +216,64 @@
             <li>
               <span class="when">2026</span>
               <div>
-                <b data-i18n="cvItem1Title">LED Clock — PWA-годинник</b>
-                <p data-i18n="cvItem1Text">Годинник на LED-табло: будильник, таймер, власні звуки. Встановлюється на телефон, працює офлайн.</p>
+                <b data-i18n="cvItem1Title">Відключення Волині (Svitlo) — Android-застосунок</b>
+                <p data-i18n="cvItem1Text">Flutter/Dart: парсинг офіційного графіка відключень Волиньобленерго, пошук черги (1.1–6.2) за адресою, автооновлення та віджет.</p>
               </div>
             </li>
             <li>
               <span class="when">2026</span>
               <div>
-                <b data-i18n="cvItem2Title">Фітнес Рулетка — PWA для тренувань</b>
-                <p data-i18n="cvItem2Text">Колесо випадкових вправ, таймер, музика з YouTube, гейміфікація з XP і синхронізація через Firebase.</p>
+                <b data-i18n="cvItem2Title">MasterHub — курсовий маркетплейс</b>
+                <p data-i18n="cvItem2Text">Модульний моноліт (Node.js, Express, SQLite/PostgreSQL), ADR, OpenAPI, HttpOnly cookie auth, ролі, OpenTelemetry та SPA.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">2026</span>
+              <div>
+                <b data-i18n="cvItem3Title">UA TV — IPTV/EPG плагін</b>
+                <p data-i18n="cvItem3Text">JavaScript-плагін для українських телеканалів із плейлистами iptv-org, телепрограмою EPG, фільтрами категорій і пошуком.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">2026</span>
+              <div>
+                <b data-i18n="cvItem4Title">Фітнес Рулетка — PWA для тренувань</b>
+                <p data-i18n="cvItem4Text">Колесо випадкових вправ, таймер, музика (YouTube/SoundCloud/MP3), гейміфікація з XP і синхронізація через Firebase.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">2026</span>
+              <div>
+                <b data-i18n="cvItem5Title">MiniBin — утиліта для Windows</b>
+                <p data-i18n="cvItem5Text">Tray-застосунок на C#/.NET 10: стан кошика, очищення по Shift+кліку, drag &amp; drop файлів, гарячі клавіші й власні іконки.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">2026</span>
+              <div>
+                <b data-i18n="cvItem6Title">LED Clock &amp; owenvibe-site — PWA</b>
+                <p data-i18n="cvItem6Text">LED-годинник (Vite, будильник, таймер) та особистий сайт-візитка з офлайн-кешем, палітрою команд Ctrl/⌘+K і GitHub Actions.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">2025–2026</span>
+              <div>
+                <b data-i18n="cvItem7Title">Фітнес-снейки, Todo List, WATER 2.0</b>
+                <p data-i18n="cvItem7Text">Набір компактних веб-утиліт і PWA для щоденних звичок: трекер активності, офлайн-список завдань, нагадування про воду.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">2026</span>
+              <div>
+                <b data-i18n="cvItem8Title">Flutter &amp; .NET Labs (ЛНТУ)</b>
+                <p data-i18n="cvItem8Text">Лабораторні на Flutter (Provider, Dio, теми, форми, маршрутизація), демо REST API для .NET MAUI (Dockerfile), модулі з архітектури та k8s-demo.</p>
               </div>
             </li>
             <li>
               <span class="when">2025</span>
               <div>
-                <b data-i18n="cvItem3Title">MiniBin — утиліта для Windows</b>
-                <p data-i18n="cvItem3Text">Tray-застосунок на C#/.NET: стан кошика, очищення по Shift+кліку, перетягування файлів.</p>
+                <b data-i18n="cvItem9Title">FastAPI + React Labs (ВОФК НУХТ)</b>
+                <p data-i18n="cvItem9Text">REST API для гуртожитків (Pydantic, SQLite, Alembic), JWT-автентифікація з bcrypt та WebSocket-чат у реальному часі.</p>
               </div>
             </li>
           </ul>
@@ -233,10 +283,17 @@
           <h3 class="subhead" data-i18n="cvEducation">освіта</h3>
           <ul class="timeline">
             <li>
-              <span class="when" data-i18n="cvEduWhen">2023—2027</span>
+              <span class="when" data-i18n="cvEdu1When">2025—…</span>
               <div>
-                <b data-i18n="cvEduTitle">Коледж · розробка програмного забезпечення</b>
-                <p data-i18n="cvEduText">Веб-технології, бази даних, ООП, C#/.NET, Flutter. Курсові та лабораторні — на GitHub.</p>
+                <b data-i18n="cvEdu1Title">ЛНТУ · Інженерія програмного забезпечення (ІПЗ-32)</b>
+                <p data-i18n="cvEdu1Text">Архітектура ПЗ, веб-програмування, мобільна розробка (Flutter), .NET, DevOps, OpenTelemetry, Docker/Kubernetes.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when" data-i18n="cvEdu2When">2021—2025</span>
+              <div>
+                <b data-i18n="cvEdu2Title">ВОФК НУХТ · Інженерія програмного забезпечення (ІПЗ)</b>
+                <p data-i18n="cvEdu2Text">Веб-технології, бази даних, ООП, Python/FastAPI, React, C#/.NET. Курсові та лабораторні — на GitHub.</p>
               </div>
             </li>
           </ul>
@@ -244,7 +301,7 @@
 
         <div class="cv-block">
           <h3 class="subhead" data-i18n="cvSkills">технології</h3>
-          <p class="cv-skills">HTML · CSS · JavaScript · TypeScript · React · Node.js · C# · .NET · Flutter · Git · Firebase · PWA</p>
+          <p class="cv-skills">HTML · CSS · JavaScript · TypeScript · React · Node.js · Express · Python · FastAPI · C# · .NET · Flutter · Dart · SQLite · PostgreSQL · Firebase · Docker · OpenTelemetry · Tailwind CSS · Vite · Git · PWA</p>
         </div>
 
         <a class="submit cv-print" id="cvDownload" href="cv.pdf" download="extremeowen-cv.pdf" data-i18n="cvPrint">Завантажити PDF</a>

@@ -1,6 +1,157 @@
 {
-  "generatedAt": "2026-12-28T15:50:44.125Z",
+  "generatedAt": "2026-12-28T16:21:29.064Z",
   "repos": {
+    "extremeowen/svitlo": {
+      "stars": 0,
+      "language": "Dart",
+      "pushed_at": "2026-12-28T16:01:25Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/owenvibe-site": {
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-28T15:50:45Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/labflutter13": {
+      "stars": 0,
+      "language": "Dart",
+      "pushed_at": "2026-11-19T11:59:14Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/lab15api": {
+      "stars": 0,
+      "language": "C#",
+      "pushed_at": "2026-11-17T16:40:22Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/labflutter12": {
+      "stars": 0,
+      "language": "Dart",
+      "pushed_at": "2026-11-12T12:18:39Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/uatv": {
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-11-28T23:06:32Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/k8s-demo": {
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-11-10T14:14:31Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/masterhub": {
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-11-10T13:34:19Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/masterhub-coursework": {
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-20T07:22:14Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/lab08-flutter": {
+      "stars": 0,
+      "language": "Dart",
+      "pushed_at": "2026-11-04T10:34:07Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/lab10-flutter": {
+      "stars": 0,
+      "language": "Dart",
+      "pushed_at": "2026-11-04T10:16:10Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/lab09-flutter": {
+      "stars": 0,
+      "language": "Dart",
+      "pushed_at": "2026-11-04T09:43:54Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/minibin": {
+      "stars": 0,
+      "language": "C#",
+      "pushed_at": "2026-11-02T20:45:37Z",
+      "lastMessage": "Add files via upload",
+      "weekly": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "extremeowen/lab07-flutter": {
+      "stars": 0,
+      "language": "Dart",
+      "pushed_at": "2026-10-21T11:43:49Z",
+      "lastMessage": "",
+      "weekly": []
+    },
     "extremeowen/sport": {
       "stars": 0,
       "language": "JavaScript",
@@ -61,65 +212,40 @@
         0
       ]
     },
-    "extremeowen/minibin": {
+    "extremeowen/architecturemodule1": {
       "stars": 0,
-      "language": null,
-      "pushed_at": "2026-11-02T20:45:37Z",
-      "lastMessage": "Add files via upload",
-      "weekly": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ]
+      "language": "JavaScript",
+      "pushed_at": "2026-10-14T18:25:37Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/vebmodule1": {
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-10-14T15:46:34Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/lab06": {
+      "stars": 0,
+      "language": "Dart",
+      "pushed_at": "2026-10-14T13:46:54Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/architecture-lab-3": {
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at": "2026-10-07T07:58:28Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/my": {
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-07-08T19:35:29Z",
+      "lastMessage": "",
+      "weekly": []
     },
     "extremeowen/app": {
       "stars": 0,
@@ -180,6 +306,48 @@
         0,
         0
       ]
+    },
+    "extremeowen/ToDo-List": {
+      "stars": 0,
+      "language": "HTML",
+      "pushed_at": "2025-11-06T15:06:02Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/WATER2.0": {
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2025-07-11T20:26:20Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/lab9web": {
+      "stars": 0,
+      "language": "TypeScript",
+      "pushed_at": "2025-04-25T13:19:34Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/Lab8web": {
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2025-04-25T13:11:01Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/FastApiLab6": {
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2025-04-25T13:03:26Z",
+      "lastMessage": "",
+      "weekly": []
+    },
+    "extremeowen/FastApiLab7": {
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2025-04-13T17:09:40Z",
+      "lastMessage": "",
+      "weekly": []
     }
   }
 }

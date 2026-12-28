@@ -40,24 +40,254 @@ const CONFIG = {
      Карток може бути 1, 3, 6 — сітка сама переносить рядки. */
   projects: [
     {
+      name: { uk: "Відключення Волині (Svitlo)", en: "Volyn Outages (Svitlo)" },
+      desc: {
+        uk: "Android-застосунок для перегляду графіків погодинних відключень Волиньобленерго: парсить кольорову таблицю з офіційного віджета, визначає чергу (1.1–6.2) за адресою, автооновлення щохвилини та віджет для робочого екрана.",
+        en: "Android app for Volynoblenergo hourly outage schedules: parses the official widget image cells into time intervals, finds queues (1.1–6.2) by address, auto-refreshes every minute, and includes a home-screen widget."
+      },
+      tags: ["Flutter", "Android", "Dart"],
+      url: "https://github.com/extremeowen/svitlo",
+      demo: "https://extremeowen.github.io/svitlo/"
+    },
+    {
+      name: { uk: "MasterHub (курсова)", en: "MasterHub (coursework)" },
+      desc: {
+        uk: "Маркетплейс побутових послуг в Україні: модульний моноліт (api → service → domain → repository), авторизація через HttpOnly cookie, ролі user/admin, відгуки, адмін-панель, OpenTelemetry-спостережуваність та SPA на чистому JS.",
+        en: "Ukrainian home-services marketplace: modular monolith (api → service → domain → repository), HttpOnly cookie auth, user/admin roles, reviews, admin panel, OpenTelemetry observability, and a vanilla JS SPA."
+      },
+      tags: ["Node.js", "JavaScript", "Architecture", "OpenTelemetry"],
+      url: "https://github.com/extremeowen/masterhub-coursework"
+    },
+    {
+      name: { uk: "MasterHub API", en: "MasterHub API" },
+      desc: {
+        uk: "Надійний REST CRUD API для замовлень: ADR-документація, OpenAPI 3.0.3 контракт, Idempotency-Key, rate limit (429), X-Request-Id, degraded mode (503), SQLite/PostgreSQL та CI-тести.",
+        en: "Resilient REST CRUD API for orders featuring ADRs, an OpenAPI 3.0.3 contract, Idempotency-Key, rate limiting (429), X-Request-Id, degraded mode (503), SQLite/PostgreSQL, and CI tests."
+      },
+      tags: ["Node.js", "JavaScript", "REST API"],
+      url: "https://github.com/extremeowen/masterhub"
+    },
+    {
+      name: { uk: "UA TV (IPTV плагін)", en: "UA TV (IPTV plugin)" },
+      desc: {
+        uk: "JS-плагін для перегляду українських телеканалів із плейлиста iptv-org і телепрограми (EPG): категорії, пошук і вибір якості.",
+        en: "JavaScript plugin for Ukrainian TV channels powered by iptv-org playlists and EPG guides, with category filters, search, and quality selection."
+      },
+      tags: ["JavaScript", "IPTV"],
+      url: "https://github.com/extremeowen/uatv"
+    },
+    {
       name: { uk: "Фітнес Рулетка", en: "Fitness Roulette" },
-      desc: { uk: "PWA для домашніх тренувань: колесо вправ, таймер, музика й гейміфікація з XP.", en: "Workout PWA: spinning exercise wheel, timer, music and XP levels." },
+      desc: {
+        uk: "PWA для домашніх тренувань: колесо вправ, таймер, музика (YouTube / SoundCloud / локальний MP3), гейміфікація з XP і синхронізація через Firebase.",
+        en: "Workout PWA: spinning exercise wheel, timer, music player (YouTube / SoundCloud / local MP3), XP gamification, and Firebase sync."
+      },
       tags: ["PWA", "JavaScript", "Firebase"],
       url: "https://github.com/extremeowen/sport",
-      demo: "https://extremeowen.github.io/sport/",
+      demo: "https://extremeowen.github.io/sport/"
     },
     {
       name: { uk: "MiniBin", en: "MiniBin" },
-      desc: { uk: "Tray-утиліта для Windows, яка керує кошиком без зайвих вікон.", en: "Windows tray app that controls the Recycle Bin without extra windows." },
+      desc: {
+        uk: "Компактна tray-утиліта для керування кошиком Windows на C#/.NET 10: стан у треї, очищення по Shift+кліку, drag & drop файлів, гарячі клавіші, автозапуск і власні іконки (ICO/PNG/GIF).",
+        en: "Compact Windows tray utility for the Recycle Bin in C#/.NET 10: live status icon, Shift+click empty, drag & drop delete, hotkeys, autostart, and custom icons (ICO/PNG/GIF)."
+      },
       tags: ["C#", ".NET", "Windows"],
       url: "https://github.com/extremeowen/minibin"
     },
     {
       name: { uk: "LED Clock", en: "LED Clock" },
-      desc: { uk: "Годинник на LED-табло: PWA з будильником, таймером і власними звуками.", en: "LED-style clock PWA with alarm, timer and built-in sounds." },
+      desc: {
+        uk: "Годинник на LED-табло (Мульти-годинник): PWA з будильником, таймером і власними звуками, зібраний на Vite.",
+        en: "LED-style multi-clock PWA with alarm, timer, and built-in sounds, built with Vite."
+      },
       tags: ["PWA", "JavaScript", "Vite"],
       url: "https://github.com/extremeowen/app",
-      demo: "https://extremeowen.github.io/app/",
+      demo: "https://extremeowen.github.io/app/"
+    },
+    {
+      name: { uk: "Фітнес-снейки", en: "Fitness Snacks" },
+      desc: {
+        uk: "Мобільний PWA-трекер короткої домашньої активності: присідання, планка, прес і прогулянки.",
+        en: "Mobile PWA tracker for quick daily home activity: squats, plank, abs, and walks."
+      },
+      tags: ["PWA", "JavaScript"],
+      url: "https://github.com/extremeowen/my",
+      demo: "https://extremeowen.github.io/my/"
+    },
+    {
+      name: { uk: "Todo List", en: "Todo List" },
+      desc: {
+        uk: "Легкий офлайн-список завдань із маніфестом та сервіс-воркером — встановлюється на телефон як PWA.",
+        en: "Lightweight offline task manager with a web manifest and service worker, installable as a PWA."
+      },
+      tags: ["PWA", "HTML", "JavaScript"],
+      url: "https://github.com/extremeowen/ToDo-List",
+      demo: "https://extremeowen.github.io/ToDo-List/"
+    },
+    {
+      name: { uk: "Нагадування про воду (WATER 2.0)", en: "Water Reminder (WATER 2.0)" },
+      desc: {
+        uk: "Веб-додаток для контролю питного режиму зі звуковими нагадуваннями, темою світла/темна та інтерфейсом на Tailwind CSS.",
+        en: "Water reminder web app with audio alerts, light/dark theme toggle, and a Tailwind CSS interface."
+      },
+      tags: ["JavaScript", "HTML", "Tailwind"],
+      url: "https://github.com/extremeowen/WATER2.0",
+      demo: "https://extremeowen.github.io/WATER2.0/"
+    },
+    {
+      name: { uk: "owenvibe-site", en: "owenvibe-site" },
+      desc: {
+        uk: "Особистий сайт-візитка у стилі Apple без фреймворків: вкладки з #hash-роутингом, офлайн PWA, палітра команд Ctrl/⌘+K, UA/EN, тема й жива статистика з GitHub.",
+        en: "Personal Apple-style card site with zero frameworks: #hash tabs, offline PWA, Ctrl/⌘+K command palette, UA/EN toggle, theme switcher, and live GitHub stats."
+      },
+      tags: ["PWA", "JavaScript", "HTML"],
+      url: "https://github.com/extremeowen/owenvibe-site",
+      demo: "https://extremeowen.is-a.dev/"
+    },
+    {
+      name: { uk: "Lab 15 API (.NET)", en: "Lab 15 API (.NET)" },
+      desc: {
+        uk: "Демо REST API на C#/.NET для лабораторної з .NET MAUI: маршрути успішної відповіді, порожнього масиву, 503-помилки, битого JSON і затримки 15 с + Dockerfile для Render.",
+        en: "Demo REST API in C#/.NET for a .NET MAUI lab: normal, empty, 503 error, invalid JSON, and 15s slow endpoints with a Dockerfile for Render."
+      },
+      tags: ["C#", ".NET", "REST API", "Lab"],
+      url: "https://github.com/extremeowen/lab15api"
+    },
+    {
+      name: { uk: "Flutter Lab 13 — Forms + Dio", en: "Flutter Lab 13 — Forms + Dio" },
+      desc: {
+        uk: "Лабораторна з Flutter: екрани входу, реєстрації та відновлення пароля з іменованою навігацією та HTTP-клієнтом Dio.",
+        en: "Flutter lab: login, register, and reset-password screens with named routes and the Dio HTTP client."
+      },
+      tags: ["Flutter", "Dart", "Lab"],
+      url: "https://github.com/extremeowen/labflutter13"
+    },
+    {
+      name: { uk: "Flutter Lab 12 — Provider", en: "Flutter Lab 12 — Provider" },
+      desc: {
+        uk: "Демо керування станом у Flutter через Provider (ChangeNotifierProvider): динамічні радіуси заокруглення контейнера.",
+        en: "Flutter state management demo using Provider (ChangeNotifierProvider) to control container border radii."
+      },
+      tags: ["Flutter", "Dart", "Lab"],
+      url: "https://github.com/extremeowen/labflutter12"
+    },
+    {
+      name: { uk: "Flutter Lab 10 — Text Previewer", en: "Flutter Lab 10 — Text Previewer" },
+      desc: {
+        uk: "Навчальний Flutter-застосунок попереднього перегляду тексту з передачею параметрів між екранами.",
+        en: "Educational Flutter text previewer app passing user input between screens."
+      },
+      tags: ["Flutter", "Dart", "Lab"],
+      url: "https://github.com/extremeowen/lab10-flutter"
+    },
+    {
+      name: { uk: "Flutter Lab 9 — Forms Lab", en: "Flutter Lab 9 — Forms Lab" },
+      desc: {
+        uk: "Багатоекранні форми авторизації (логін, реєстрація, скидання пароля) на Flutter із Material 3 та іменованими маршрутами.",
+        en: "Multi-screen auth forms (login, register, reset password) in Flutter using Material 3 and named routes."
+      },
+      tags: ["Flutter", "Dart", "Lab"],
+      url: "https://github.com/extremeowen/lab09-flutter"
+    },
+    {
+      name: { uk: "Flutter Lab 8 — Themed Forms", en: "Flutter Lab 8 — Themed Forms" },
+      desc: {
+        uk: "Реалізація кастомної теми (AppTheme) для екранів входу, реєстрації й відновлення пароля на Flutter.",
+        en: "Custom light theme (AppTheme) applied to login, registration, and password reset screens in Flutter."
+      },
+      tags: ["Flutter", "Dart", "Lab"],
+      url: "https://github.com/extremeowen/lab08-flutter"
+    },
+    {
+      name: { uk: "Flutter Lab 7 — RGB Picker", en: "Flutter Lab 7 — RGB Picker" },
+      desc: {
+        uk: "Stateful-застосунок на Flutter для інтерактивного підбору RGB-кольору в реальному часі.",
+        en: "Stateful Flutter app for interactive real-time RGB color picking."
+      },
+      tags: ["Flutter", "Dart", "Lab"],
+      url: "https://github.com/extremeowen/lab07-flutter"
+    },
+    {
+      name: { uk: "Flutter Lab 6 — Sign In UI", en: "Flutter Lab 6 — Sign In UI" },
+      desc: {
+        uk: "Перша навчальна робота з верстки екрана входу на Flutter.",
+        en: "Introductory Flutter lab implementing a sign-in screen layout."
+      },
+      tags: ["Flutter", "Dart", "Lab"],
+      url: "https://github.com/extremeowen/lab06"
+    },
+    {
+      name: { uk: "OrderFlow — Architecture Module 1", en: "OrderFlow — Architecture Module 1" },
+      desc: {
+        uk: "Модуль з архітектури ПЗ: аналіз модульного моноліту OrderFlow, залежностей, trade-offs, метрик і плану змін.",
+        en: "Software Architecture module analyzing the OrderFlow modular monolith, boundaries, trade-offs, metrics, and change plan."
+      },
+      tags: ["Node.js", "Architecture", "Lab"],
+      url: "https://github.com/extremeowen/architecturemodule1"
+    },
+    {
+      name: { uk: "Orders API — Web Module 1", en: "Orders API — Web Module 1" },
+      desc: {
+        uk: "Рефакторинг та аналіз Express Orders API: розділення HTTP/бізнес-логіки й даних, валідація, обробка помилок і load-тести.",
+        en: "Refactoring and latency analysis of an Express Orders API: layered separation, validation, error handling, and load tests."
+      },
+      tags: ["Node.js", "JavaScript", "REST API", "Lab"],
+      url: "https://github.com/extremeowen/vebmodule1"
+    },
+    {
+      name: { uk: "Real-time Chat (FastAPI + React)", en: "Real-time Chat (FastAPI + React)" },
+      desc: {
+        uk: "Веб-чат у реальному часі через WebSocket: бекенд на FastAPI (Python), клієнт на React + Vite.",
+        en: "Real-time WebSocket chat powered by a FastAPI (Python) backend and a React + Vite frontend."
+      },
+      tags: ["Python", "FastAPI", "React", "Lab"],
+      url: "https://github.com/extremeowen/lab9web"
+    },
+    {
+      name: { uk: "JWT Auth (FastAPI + React)", en: "JWT Auth (FastAPI + React)" },
+      desc: {
+        uk: "Система реєстрації й входу з JWT-токенами, хешуванням паролів bcrypt, захищеними ендпоінтами та UI на React + Axios.",
+        en: "Registration and login system with JWT tokens, bcrypt password hashing, protected routes, and a React + Axios UI."
+      },
+      tags: ["Python", "FastAPI", "React", "Lab"],
+      url: "https://github.com/extremeowen/Lab8web"
+    },
+    {
+      name: { uk: "Dormitory API v2 (FastAPI + Alembic)", en: "Dormitory API v2 (FastAPI + Alembic)" },
+      desc: {
+        uk: "Розвиток REST API керування гуртожитками на FastAPI: міграції бази даних через Alembic та тести.",
+        en: "Extended FastAPI REST API for dormitory management with Alembic migrations and automated tests."
+      },
+      tags: ["Python", "FastAPI", "REST API", "Lab"],
+      url: "https://github.com/extremeowen/FastApiLab7"
+    },
+    {
+      name: { uk: "Dormitory API (FastAPI)", en: "Dormitory API (FastAPI)" },
+      desc: {
+        uk: "REST API для студентських гуртожитків (кімнати, студенти, бронювання, комунальні платежі) на FastAPI, Pydantic і SQLite зі Swagger/ReDoc.",
+        en: "REST API for student dormitories (rooms, students, bookings, utility payments) built with FastAPI, Pydantic, SQLite, and Swagger/ReDoc."
+      },
+      tags: ["Python", "FastAPI", "REST API", "Lab"],
+      url: "https://github.com/extremeowen/FastApiLab6"
+    },
+    {
+      name: { uk: "Architecture Lab 3 — Checkout (fork)", en: "Architecture Lab 3 — Checkout (fork)" },
+      desc: {
+        uk: "Практична робота 3 з архітектури ПЗ (ІПЗ-32): рефакторинг checkout-бекенду, чіткі межі Payments/Orders/Inventory і перевірка архітектури тестами.",
+        en: "Software Architecture practical 3 (IPZ-32): checkout backend refactoring, strict Payments/Orders/Inventory boundaries, and automated architecture checks."
+      },
+      tags: ["TypeScript", "Node.js", "Architecture", "Lab"],
+      url: "https://github.com/extremeowen/architecture-lab-3"
+    },
+    {
+      name: { uk: "k8s-demo-app (fork)", en: "k8s-demo-app (fork)" },
+      desc: {
+        uk: "Навчальний демо-сервіс Node.js/Express для практики Docker і Kubernetes: probes (/healthz, /ready), ConfigMap/Secret, Service та Ingress.",
+        en: "Educational Node.js/Express demo service for Docker and Kubernetes practice: probes (/healthz, /ready), ConfigMap/Secret, Service, and Ingress."
+      },
+      tags: ["Node.js", "Docker", "Kubernetes", "Lab"],
+      url: "https://github.com/extremeowen/k8s-demo"
     }
   ],
 
@@ -87,6 +317,38 @@ const CONFIG = {
 
   /* Нотатки: дата, заголовок і текст (порожній рядок = новий абзац). */
   notes: [
+    {
+      date: "2026-12-28",
+      title: { uk: "Svitlo: як я навчив Flutter читати таблицю відключень", en: "Svitlo: teaching Flutter to read an outage table" },
+      text: {
+        uk: "Замість того щоби щоразу відкривати сайт обленерго, захотілося простого застосунку з віджетом. Найцікавішою частиною виявився парсинг офіційного зображення віджета: програма розбирає кольорові комірки на часові інтервали й не вгадує невідомі кольори.\n\nПошук черги (1.1–6.2) працює за адресою, графік автооновлюється щохвилини, а обрані адреси лишаються локально на телефоні.",
+        en: "Instead of reopening the utility site every time, I wanted a clean Android app with a home-screen widget. The fun part was parsing the official widget image cells into exact time intervals without guessing unknown colors.\n\nQueue lookup (1.1–6.2) works by address, refreshes every minute, and keeps saved addresses strictly on-device."
+      }
+    },
+    {
+      date: "2026-12-20",
+      title: { uk: "MasterHub: від лабораторної до курсового моноліту", en: "MasterHub: from lab API to a coursework monolith" },
+      text: {
+        uk: "У ЛНТУ проєкт MasterHub виріс із простого CRUD API до повноцінного маркетплейсу побутових послуг із шарами api → service → domain → repository, ADR-рішеннями, OpenAPI-контрактом та адмін-панеллю.\n\nОкремий кайф — додати інженерну надійність: Idempotency-Key, X-Request-Id, rate limit (429), degraded mode (503) і OpenTelemetry.",
+        en: "At LNTU, MasterHub grew from a simple CRUD API into a full home-services marketplace with layered architecture (api → service → domain → repository), ADRs, an OpenAPI spec, and an admin panel.\n\nThe best part was wiring real reliability patterns: Idempotency-Key, X-Request-Id, rate limiting (429), degraded mode (503), and OpenTelemetry."
+      }
+    },
+    {
+      date: "2026-11-28",
+      title: { uk: "UA TV та дрібні PWA: коли скрипт вирішує одну задачу", en: "UA TV and tiny PWAs: one script, one job" },
+      text: {
+        uk: "Не кожен проєкт має бути великим. UA TV — це один JS-файл, який підтягує українські канали з iptv-org і EPG-програму з пошуком і категоріями.\n\nТой самий принцип працює в Todo List, Water 2.0 і Фітнес-снейках: мінімум залежностей, запускається одразу й закриває конкретну щоденну задачу.",
+        en: "Not every project needs to be huge. UA TV is a single JS file pulling Ukrainian channels from iptv-org plus EPG listings with search and category filters.\n\nThe same idea drives Todo List, Water 2.0, and Fitness Snacks: minimal dependencies, instant startup, solving one daily habit."
+      }
+    },
+    {
+      date: "2026-11-17",
+      title: { uk: "Від ВОФК НУХТ до ЛНТУ: навіщо викладати всі лаби", en: "From VOFK NUFT to LNTU: why I publish my labs" },
+      text: {
+        uk: "Зібрав на GitHub майже весь навчальний шлях — від FastAPI + React (JWT-автентифікація, WebSocket-чат, гуртожитки з Alembic) у коледжі до Flutter (Provider, Dio, форми) і .NET mock API в університеті.\n\nКоли дивишся на старі й нові репозиторії поруч, найкраще видно прогрес: як від першого CRUD приходиш до архітектурних меж, тестів і спостережуваності.",
+        en: "I keep most of my learning path public on GitHub — from FastAPI + React (JWT auth, WebSocket chat, Alembic migrations) in college to Flutter (Provider, Dio, forms) and a .NET mock API at university.\n\nSeeing old and new repos side by side makes progress obvious: going from basic CRUD to clear boundaries, tests, and observability."
+      }
+    },
     {
       date: "2026-03-02",
       title: { uk: "Чому я роблю PWA, а не «сайти»", en: "Why I build PWAs, not “sites”" },
@@ -127,8 +389,8 @@ const I18N = {
     projectsTitle: "проєкти",
     moreProjects: "більше проєктів — на GitHub",
     aboutTitle: "про мене",
-    about1: "Студент, який будує веб-речі швидше, ніж встигає їх документувати. Починав з лабораторних на HTML і CSS, зараз найбільше часу — JavaScript, PWA та дрібні утиліти.",
-    about2: "Люблю, коли сторінка поводиться як застосунок: ставиться іконкою, працює офлайн, відкривається за секунду. Тому майже кожен проєкт вище — це PWA.",
+    about1: "Навчався у ВОФК НУХТ на спеціальності «Інженерія програмного забезпечення» (ІПЗ, 2021–2025). З 2025 року навчаюся в ЛНТУ (група ІПЗ-32). Роблю веб-додатки, мобільні утиліти та бекенд швидше, ніж встигаю їх документувати.",
+    about2: "Люблю, коли софт поводиться просто і корисно: ставиться іконкою, працює офлайн, відкривається за секунду. Тому в моєму GitHub поруч живуть PWA, Android-застосунок Svitlo на Flutter, Windows-утиліта на .NET і курсовий маркетплейс MasterHub на Node.js.",
     tab_home: "головна",
     tab_projects: "проєкти",
     tab_about: "про мене",
@@ -138,16 +400,31 @@ const I18N = {
     cvTitle: "резюме",
     cvLead: "Коротко: що вмію, де вчився і що вже зробив.",
     cvExperience: "проєкти й досвід",
-    cvItem1Title: "LED Clock — PWA-годинник",
-    cvItem1Text: "Годинник на LED-табло: будильник, таймер, власні звуки. Встановлюється на телефон, працює офлайн.",
-    cvItem2Title: "Фітнес Рулетка — PWA для тренувань",
-    cvItem2Text: "Колесо випадкових вправ, таймер, музика з YouTube, гейміфікація з XP і синхронізація через Firebase.",
-    cvItem3Title: "MiniBin — утиліта для Windows",
-    cvItem3Text: "Tray-застосунок на C#/.NET: стан кошика, очищення по Shift+кліку, перетягування файлів.",
+    cvItem1Title: "Відключення Волині (Svitlo) — Android-застосунок",
+    cvItem1Text: "Flutter/Dart: парсинг офіційного графіка відключень Волиньобленерго, пошук черги (1.1–6.2) за адресою, автооновлення та віджет.",
+    cvItem2Title: "MasterHub — курсовий маркетплейс",
+    cvItem2Text: "Модульний моноліт (Node.js, Express, SQLite/PostgreSQL), ADR, OpenAPI, HttpOnly cookie auth, ролі, OpenTelemetry та SPA.",
+    cvItem3Title: "UA TV — IPTV/EPG плагін",
+    cvItem3Text: "JavaScript-плагін для українських телеканалів із плейлистами iptv-org, телепрограмою EPG, фільтрами категорій і пошуком.",
+    cvItem4Title: "Фітнес Рулетка — PWA для тренувань",
+    cvItem4Text: "Колесо випадкових вправ, таймер, музика (YouTube/SoundCloud/MP3), гейміфікація з XP і синхронізація через Firebase.",
+    cvItem5Title: "MiniBin — утиліта для Windows",
+    cvItem5Text: "Tray-застосунок на C#/.NET 10: стан кошика, очищення по Shift+кліку, drag & drop файлів, гарячі клавіші й власні іконки.",
+    cvItem6Title: "LED Clock & owenvibe-site — PWA",
+    cvItem6Text: "LED-годинник (Vite, будильник, таймер) та особистий сайт-візитка з офлайн-кешем, палітрою команд Ctrl/⌘+K і GitHub Actions.",
+    cvItem7Title: "Фітнес-снейки, Todo List, WATER 2.0",
+    cvItem7Text: "Набір компактних веб-утиліт і PWA для щоденних звичок: трекер активності, офлайн-список завдань, нагадування про воду.",
+    cvItem8Title: "Flutter & .NET Labs (ЛНТУ)",
+    cvItem8Text: "Лабораторні на Flutter (Provider, Dio, теми, форми, маршрутизація), демо REST API для .NET MAUI (Dockerfile), модулі з архітектури та k8s-demo.",
+    cvItem9Title: "FastAPI + React Labs (ВОФК НУХТ)",
+    cvItem9Text: "REST API для гуртожитків (Pydantic, SQLite, Alembic), JWT-автентифікація з bcrypt та WebSocket-чат у реальному часі.",
     cvEducation: "освіта",
-    cvEduWhen: "2023—2027",
-    cvEduTitle: "Коледж · розробка програмного забезпечення",
-    cvEduText: "Веб-технології, бази даних, ООП, C#/.NET, Flutter. Курсові та лабораторні — на GitHub.",
+    cvEdu1When: "2025—…",
+    cvEdu1Title: "ЛНТУ · Інженерія програмного забезпечення (ІПЗ-32)",
+    cvEdu1Text: "Архітектура ПЗ, веб-програмування, мобільна розробка (Flutter), .NET, DevOps, OpenTelemetry, Docker/Kubernetes.",
+    cvEdu2When: "2021—2025",
+    cvEdu2Title: "ВОФК НУХТ · Інженерія програмного забезпечення (ІПЗ)",
+    cvEdu2Text: "Веб-технології, бази даних, ООП, Python/FastAPI, React, C#/.NET. Курсові та лабораторні — на GitHub.",
     cvSkills: "технології",
     offlineBadge: "офлайн-режим",
     backOnline: "Знову онлайн",
@@ -241,8 +518,8 @@ const I18N = {
     projectsTitle: "projects",
     moreProjects: "more projects on GitHub",
     aboutTitle: "about",
-    about1: "A student who builds web things faster than he documents them. Started with HTML/CSS coursework; these days it is mostly JavaScript, PWAs and small utilities.",
-    about2: "I like pages that behave like apps: installable, instant, working offline. That is why almost every project above is a PWA.",
+    about1: "Studied Software Engineering at VOFK NUFT (IPZ, 2021–2025). Since 2025, studying at Lutsk National Technical University (LNTU), group IPZ-32. I build web apps, mobile utilities, and backends faster than I document them.",
+    about2: "I like software that stays simple and genuinely useful: installable, instant, working offline. That is why my GitHub mixes PWAs with the Svitlo Flutter Android app, the MiniBin .NET tray utility, and the MasterHub Node.js coursework marketplace.",
     tab_home: "home",
     tab_projects: "projects",
     tab_about: "about",
@@ -252,16 +529,31 @@ const I18N = {
     cvTitle: "resume",
     cvLead: "Short version: what I can do, where I studied, what I built.",
     cvExperience: "projects & experience",
-    cvItem1Title: "LED Clock — clock PWA",
-    cvItem1Text: "LED-style clock: alarm, timer, custom sounds. Installs on a phone and works offline.",
-    cvItem2Title: "Fitness Roulette — workout PWA",
-    cvItem2Text: "Random exercise wheel, timer, YouTube music, XP gamification and Firebase sync.",
-    cvItem3Title: "MiniBin — Windows utility",
-    cvItem3Text: "C#/.NET tray app: bin state, Shift+click to empty, drag and drop files.",
+    cvItem1Title: "Volyn Outages (Svitlo) — Android app",
+    cvItem1Text: "Flutter/Dart: parses official Volynoblenergo outage schedule images, looks up queues (1.1–6.2) by address, auto-refreshes, and includes a widget.",
+    cvItem2Title: "MasterHub — coursework marketplace",
+    cvItem2Text: "Modular monolith (Node.js, Express, SQLite/PostgreSQL), ADRs, OpenAPI, HttpOnly cookie auth, roles, OpenTelemetry, and vanilla JS SPA.",
+    cvItem3Title: "UA TV — IPTV/EPG plugin",
+    cvItem3Text: "JavaScript plugin for Ukrainian TV channels powered by iptv-org playlists, EPG guides, category filters, and search.",
+    cvItem4Title: "Fitness Roulette — workout PWA",
+    cvItem4Text: "Random exercise wheel, timer, music player (YouTube/SoundCloud/MP3), XP gamification, and Firebase sync.",
+    cvItem5Title: "MiniBin — Windows utility",
+    cvItem5Text: "C#/.NET 10 tray app: Recycle Bin status, Shift+click empty, drag & drop files, custom hotkeys, and custom icons.",
+    cvItem6Title: "LED Clock & owenvibe-site — PWAs",
+    cvItem6Text: "LED-style multi-clock (Vite, alarm, timer) and personal site with offline cache, Ctrl/⌘+K command palette, and GitHub Actions.",
+    cvItem7Title: "Fitness Snacks, Todo List, WATER 2.0",
+    cvItem7Text: "Compact web utilities and PWAs for daily habits: home workout tracker, offline task list, and water intake reminder.",
+    cvItem8Title: "Flutter & .NET Labs (LNTU)",
+    cvItem8Text: "Flutter labs (Provider, Dio, theming, forms, routing), .NET MAUI demo REST API (Dockerfile), architecture modules, and k8s-demo.",
+    cvItem9Title: "FastAPI + React Labs (VOFK NUFT)",
+    cvItem9Text: "Dormitory management REST API (Pydantic, SQLite, Alembic), JWT auth with bcrypt, and a real-time WebSocket chat.",
     cvEducation: "education",
-    cvEduWhen: "2023—2027",
-    cvEduTitle: "College · software engineering",
-    cvEduText: "Web technologies, databases, OOP, C#/.NET, Flutter. Coursework and labs are on GitHub.",
+    cvEdu1When: "2025—…",
+    cvEdu1Title: "LNTU · Software Engineering (IPZ-32)",
+    cvEdu1Text: "Software architecture, web engineering, Flutter mobile development, .NET, DevOps, OpenTelemetry, Docker/Kubernetes.",
+    cvEdu2When: "2021—2025",
+    cvEdu2Title: "VOFK NUFT · Software Engineering (IPZ)",
+    cvEdu2Text: "Web technologies, databases, OOP, Python/FastAPI, React, C#/.NET. Coursework and labs are on GitHub.",
     cvSkills: "technologies",
     offlineBadge: "offline mode",
     backOnline: "Back online",
@@ -915,7 +1207,14 @@ function renderFilters() {
   if (!host) return;
   host.replaceChildren();
 
-  const tags = [...new Set(CONFIG.projects.flatMap((p) => p.tags || []))].slice(0, 6);
+  const counts = new Map();
+  CONFIG.projects.forEach((p) => {
+    (p.tags || []).forEach((tag) => counts.set(tag, (counts.get(tag) || 0) + 1));
+  });
+  const tags = [...counts.entries()]
+    .sort((a, b) => b[1] - a[1])
+    .map(([tag]) => tag)
+    .slice(0, 8);
   const options = [{ key: "all", label: t("filterAll") }, ...tags.map((tag) => ({ key: tag, label: tag }))];
 
   options.forEach((option) => {
